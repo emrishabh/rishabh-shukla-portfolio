@@ -270,7 +270,7 @@ export const projects: Project[] = [
     imageAlt: "BlooCube homepage: where brands meet their next great creators",
     links: [
       { label: "bloocube.com", href: "https://bloocube.com" },
-      { label: "GitHub", href: "https://github.com/rishabh18795-rgb/BlooCube" },
+      { label: "GitHub", href: "https://github.com/emrishabh/BlooCube" },
     ],
     note: "Multi-contributor codebase. My commits begin in October 2026.",
   },
@@ -307,7 +307,7 @@ export const projects: Project[] = [
     links: [
       { label: "setorahome.com", href: "https://www.setorahome.com" },
       { label: "Redesign preview", href: "https://setorahome-website.vercel.app" },
-      { label: "GitHub", href: "https://github.com/rishabh18795-rgb/setorahome-website" },
+      { label: "GitHub", href: "https://github.com/emrishabh/setorahome-website" },
     ],
   },
   {
@@ -332,7 +332,7 @@ export const projects: Project[] = [
     imageAlt: "InstaBeam homepage: one signal, full funnel",
     links: [
       { label: "instabeam.site", href: "https://instabeam.site" },
-      { label: "GitHub", href: "https://github.com/rishabh18795-rgb/instabeam5" },
+      { label: "GitHub", href: "https://github.com/emrishabh/instabeam5" },
     ],
   },
   {
@@ -365,7 +365,7 @@ export const projects: Project[] = [
     imageAlt: "Hasiru Nidhi homepage: escape the city, embrace nature",
     links: [
       { label: "hasiru-nidhi.vercel.app", href: "https://hasiru-nidhi.vercel.app" },
-      { label: "GitHub", href: "https://github.com/rishabh18795-rgb/hasiru-nidhi-website-2" },
+      { label: "GitHub", href: "https://github.com/emrishabh/hasiru-nidhi-website-2" },
     ],
   },
 ];
@@ -375,25 +375,25 @@ export const moreRepos = [
     name: "meta-ads-ebook",
     description: "Landing page and lead magnets for a Meta Ads eBook: checklists, ad-copy guides and prompt packs.",
     stack: "HTML · CSS",
-    href: "https://github.com/rishabh18795-rgb/meta-ads-ebook",
+    href: "https://github.com/emrishabh/meta-ads-ebook",
   },
   {
     name: "yoga",
     description: "Single-page marketing site for a yoga and wellness niche.",
     stack: "HTML · CSS",
-    href: "https://github.com/rishabh18795-rgb/yoga",
+    href: "https://github.com/emrishabh/yoga",
   },
   {
     name: "landing-page",
     description: "Course landing page built for a training offer.",
     stack: "HTML · CSS",
-    href: "https://github.com/rishabh18795-rgb/landing-page",
+    href: "https://github.com/emrishabh/landing-page",
   },
   {
     name: "rishabh-shukla-portfolio",
     description: "This site. Static Next.js export, deployed to GitHub Pages by GitHub Actions.",
     stack: "Next.js · TypeScript · Tailwind",
-    href: "https://github.com/rishabh18795-rgb/rishabh-shukla-portfolio",
+    href: "https://github.com/emrishabh/rishabh-shukla-portfolio",
   },
 ];
 

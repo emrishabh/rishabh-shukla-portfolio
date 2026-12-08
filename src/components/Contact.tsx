@@ -8,7 +8,7 @@ const channels = [
   { icon: Mail, label: "Email", value: site.email, href: `mailto:${site.email}` },
   { icon: Phone, label: "Phone", value: site.phone, href: site.phoneHref },
   { icon: LinkedInIcon, label: "LinkedIn", value: "rishabh-shukla-896681a4", href: site.linkedin, external: true },
-  { icon: GitHubIcon, label: "GitHub", value: "rishabh18795-rgb", href: site.github, external: true },
+  { icon: GitHubIcon, label: "GitHub", value: "emrishabh", href: site.github, external: true },
 ];
 
 export function Contact() {

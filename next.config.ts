@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-// Served from https://rishabh18795-rgb.github.io/rishabh-shukla-portfolio/
+// Served from https://emrishabh.github.io/rishabh-shukla-portfolio/
 // Set PAGES_BASE_PATH="" to serve from a domain root (e.g. a custom domain).
 const basePath = process.env.PAGES_BASE_PATH ?? "/rishabh-shukla-portfolio";
 

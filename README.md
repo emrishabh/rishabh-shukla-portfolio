@@ -2,7 +2,7 @@
 
 Personal portfolio of **Rishabh Shukla**: Startup Operator, 0-to-1 Builder, Growth Strategist and Business Operations & Technology Execution professional based in Lucknow, India.
 
-**Live site:** https://rishabh18795-rgb.github.io/rishabh-shukla-portfolio/
+**Live site:** https://emrishabh.github.io/rishabh-shukla-portfolio/
 
 The site presents MechServi (where Rishabh leads startup operations and growth), his consulting engagements, and selected ventures: BlooCube, SetoraHome, InstaBeam and Hasiru Nidhi. Each project lists the role held, the problem solved, what was built, what is still planned, and a technology stack taken from the actual repository.
 
