@@ -4,7 +4,7 @@ Personal portfolio of **Rishabh Shukla**: Startup Operator, 0-to-1 Builder, Grow
 
 **Live site:** https://emrishabh.github.io/rishabh-shukla-portfolio/
 
-The site presents MechServi (where Rishabh leads startup operations and growth), his consulting engagements, and selected ventures: BlooCube, SetoraHome, InstaBeam and Hasiru Nidhi. Each project lists the role held, the problem solved, what was built, what is still planned, and a technology stack taken from the actual repository.
+The site presents MechServi (where Rishabh leads startup operations and growth), his consulting engagements, and selected ventures: Hasiru Nidhi (current), BlooCube, SetoraHome and InstaBeam. Each project lists the role held, the problem solved, what was built, what is still planned, and a technology stack taken from the actual repository.
 
 ## Tech stack
 
@@ -21,7 +21,7 @@ The site presents MechServi (where Rishabh leads startup operations and growth),
 
 ## Sections
 
-Home (hero, capabilities, featured case study) · Technical Skills · Experience (capability-based, no dates: roles, consulting engagements, Engineering Foundations & Industrial Experience, education) · Projects · Contact (form + direct channels) · Resume download
+Home (hero, capabilities, featured case study) · Technical Skills · Experience (capability-based, no dates: roles, consulting engagements, Engineering Foundations & Industrial Experience, education) · Projects · Meta Ads eBook (with product analysis) · Contact (form + direct channels) · Resume download
 
 **MechServi case study** (`/mechservi/`): investor-style founder case study of a connected vehicle-care marketplace: traction (founder-reported figures kept separate from the verified Nov 2025 – Apr 2026 sample), three-sided ecosystem, real customer, partner and admin app screenshots (developed, in deployment), price-free business model, acquisition, retention, operations, technology, growth opportunities, founder ownership and social links. No charts. Data rules: no prices, no customer personal data, figures never summed across sources. Figures and their derivation live in `src/lib/mechservi.ts`.
 

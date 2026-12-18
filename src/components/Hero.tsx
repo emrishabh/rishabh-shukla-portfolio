@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, Blocks, Cog, LineChart, MapPin, Rocket, type LucideIcon } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Blocks, Cog, LineChart, MapPin, Rocket, type LucideIcon } from "lucide-react";
 import { asset, site } from "@/lib/site";
 import { Reveal } from "./ui";
 
@@ -31,6 +31,25 @@ export function Hero() {
           <span className="hidden h-px w-10 shrink-0 bg-cyan/60 sm:block" aria-hidden />
           Strategy · Business Operations · Growth
         </motion.p>
+
+        <motion.a
+          {...fadeUp(0.03)}
+          href="https://www.hasirunidhi.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group mt-6 inline-flex max-w-full flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl border border-live/30 bg-live/5 px-4 py-2 text-sm transition hover:border-live sm:rounded-full"
+        >
+          <span className="inline-flex items-center gap-2 text-live">
+            <span className="size-1.5 rounded-full bg-live" aria-hidden />
+            Currently working
+          </span>
+          <span className="text-fg/85">Product &amp; Technology Development, Hasiru Nidhi</span>
+          <span className="inline-flex items-center gap-1 text-cyan">
+            www.hasirunidhi.com
+            <ArrowUpRight className="size-3.5" aria-hidden />
+            <span className="sr-only">(opens in a new tab)</span>
+          </span>
+        </motion.a>
 
         <motion.p {...fadeUp(0.06)} className="mt-8 text-3xl font-medium tracking-[-0.03em] text-fg md:text-4xl">
           Rishabh <span className="font-serif font-normal italic">Shukla</span>
@@ -152,10 +171,8 @@ export function Overview() {
         </Reveal>
 
         <Reveal className="lg:col-span-2">
-          <Link
-            href="/mechservi/"
-            aria-label="Explore MechServi case study"
-            className="group grid overflow-hidden rounded-3xl border border-line bg-ink-2 transition-colors hover:border-cyan/50 lg:grid-cols-[1fr_1.05fr]"
+          <div
+            className="group relative grid overflow-hidden rounded-3xl border border-line bg-ink-2 transition-colors hover:border-cyan/50 lg:grid-cols-[1fr_1.05fr]"
           >
             <div className="flex flex-col justify-center p-7 md:p-10">
               <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.28em] text-cyan">
@@ -170,13 +187,29 @@ export function Overview() {
                 Developed a technology-enabled vehicle-care business connecting customers, garages and service partners
                 through digital platforms, performance marketing, WhatsApp automation and operational systems.
               </p>
-              <span className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-cyan transition group-hover:text-fg">
+              <Link
+                href="/mechservi/"
+                className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-cyan transition after:absolute after:inset-0 after:rounded-3xl group-hover:text-fg"
+              >
                 Explore MechServi Case Study
                 <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden />
-              </span>
+              </Link>
             </div>
             <div className="relative border-t border-line bg-panel p-5 md:p-7 lg:border-l lg:border-t-0">
               <div className="overflow-hidden rounded-xl border border-line shadow-[0_30px_60px_-30px_rgba(0,0,0,0.8)]">
+                <div className="flex items-center gap-1.5 border-b border-line px-4 py-3">
+                  <span className="size-2.5 rounded-full bg-white/10" />
+                  <span className="size-2.5 rounded-full bg-white/10" />
+                  <span className="size-2.5 rounded-full bg-white/10" />
+                  <a
+                    href={site.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="relative z-10 ml-3 font-mono text-xs text-cyan transition hover:text-fg"
+                  >
+                    www.mechservi.in<span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </div>
                 <Image
                   src={asset("/mechservi/website-hero.jpg")}
                   alt="MechServi website: doorstep vehicle-care services in Lucknow"
@@ -187,7 +220,7 @@ export function Overview() {
                 />
               </div>
             </div>
-          </Link>
+          </div>
         </Reveal>
       </div>
     </section>

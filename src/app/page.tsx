@@ -1,4 +1,5 @@
 import { Contact, Footer } from "@/components/Contact";
+import { Ebook } from "@/components/Ebook";
 import { Experience } from "@/components/Experience";
 import { Hero, Overview } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
@@ -18,6 +19,7 @@ export default function Home() {
         <Skills />
         <Experience />
         <Projects />
+        <Ebook />
         <Contact />
       </main>
       <Footer />

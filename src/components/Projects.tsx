@@ -28,7 +28,7 @@ function ProjectCase({ p, index }: { p: Project; index: number }) {
             <span className="size-2.5 rounded-full bg-white/10" />
             <span className="size-2.5 rounded-full bg-white/10" />
             <span className="size-2.5 rounded-full bg-white/10" />
-            <span className="ml-3 truncate font-mono text-[11px] text-dim">{p.links[0].href.replace("https://", "")}</span>
+            <span className="ml-3 truncate font-mono text-xs text-cyan">{p.links[0].href.replace("https://", "")}</span>
           </div>
           <div className="relative aspect-[16/10] overflow-hidden">
             <Image
@@ -41,7 +41,7 @@ function ProjectCase({ p, index }: { p: Project; index: number }) {
             <div className="absolute inset-0 bg-gradient-to-t from-ink/40 to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
           </div>
         </a>
-        <p className="mt-3 font-mono text-[11px] text-dim">Screenshot of the live site, captured November 2026.</p>
+        <p className="mt-3 font-mono text-[11px] text-dim">Screenshot of the live site, captured {p.captured ?? "November 2026"}.</p>
       </Reveal>
 
       <Reveal delay={0.05}>
@@ -172,7 +172,7 @@ export function Projects() {
 
         <Reveal className="mt-10 border-t border-line pt-16">
           <h3 className="font-mono text-[11px] uppercase tracking-[0.28em] text-muted">More on GitHub</h3>
-          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {moreRepos.map((r) => (
               <a
                 key={r.name}

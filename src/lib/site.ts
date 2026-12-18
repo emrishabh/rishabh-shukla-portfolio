@@ -18,7 +18,7 @@ export const site = {
   phoneHref: "tel:+919559133317",
   linkedin: "https://www.linkedin.com/in/rishabh-shukla-896681a4",
   github: "https://github.com/emrishabh",
-  website: "https://mechservi.in",
+  website: "https://www.mechservi.in",
   resume: "/Rishabh_Shukla_Resume_2026.pdf",
   resumeFileName: "Rishabh_Shukla_Resume_2026.pdf",
   // FormSubmit forwards submissions to the inbox below. No API key is involved.
@@ -30,6 +30,7 @@ export const navItems = [
   { id: "skills", label: "Technical Skills" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
+  { id: "ebook", label: "eBook" },
   { id: "contact", label: "Contact" },
 ] as const;
 

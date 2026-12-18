@@ -197,7 +197,7 @@ export const tech: { name: string; detail: string; stack: string[]; status: Stat
   { name: "Partner app", detail: "Onboarding, KYC, job requests, execution, earnings and settlements.", stack: ["Flutter", "Dart"], status: "developed" },
   { name: "Admin dashboard", detail: "Operations, partners, catalogue, finance and audit.", stack: ["Next.js", "React", "TypeScript"], status: "developed" },
   { name: "Platform API", detail: "Bookings, matching, payments, commission, subscriptions, real-time updates; ~227 automated tests.", stack: ["NestJS", "Prisma", "PostgreSQL", "Razorpay", "WhatsApp Cloud API"], status: "developed" },
-  { name: "mechservi.in", detail: "Live marketing website with service catalogue, partner sign-up and WhatsApp booking.", stack: ["Netlify", "WhatsApp click-to-chat"], status: "live" },
+  { name: "www.mechservi.in", detail: "Live marketing website with service catalogue, partner sign-up and WhatsApp booking.", stack: ["Netlify", "WhatsApp click-to-chat"], status: "live" },
 ];
 
 export const scalability = [
@@ -242,7 +242,7 @@ export const ownershipNote =
 export const social = [
   { label: "Instagram", handle: "@mechservi", href: "https://www.instagram.com/mechservi/" },
   { label: "Facebook", handle: "Mechservi Technology", href: "https://www.facebook.com/people/Mechservi-Technology/61574689574135/" },
-  { label: "Website", handle: "mechservi.in", href: "https://mechservi.in" },
+  { label: "Website", handle: "www.mechservi.in", href: "https://www.mechservi.in" },
 ];
 
 export const method = [

@@ -34,6 +34,11 @@ function ExperienceItem({ e, open, onToggle, highlight }: { e: Exp; open: boolea
             <span className="rounded-full border border-line px-2 py-0.5 font-mono text-[10px] uppercase tracking-widest text-muted">
               {e.kind}
             </span>
+            {e.current && (
+              <span className="rounded-full border border-live/30 px-2 py-0.5 font-mono text-[10px] uppercase tracking-widest text-live">
+                Currently working
+              </span>
+            )}
           </div>
           <p className="mt-1 text-sm text-cyan">{e.role}</p>
           <p className="mt-2 text-sm text-muted">{e.description}</p>
@@ -212,8 +217,7 @@ export function Experience() {
             <Reveal className="mt-14 flex items-center gap-4 border-t border-line pt-8">
               <GraduationCap className="size-5 text-cyan" aria-hidden />
               <div>
-                <p className="font-medium">Bachelor of Technology (B.Tech), Mechanical Engineering</p>
-                <p className="text-sm text-muted">Glocal University, Saharanpur</p>
+                <p className="font-medium">B.Tech in Mechanical Engineering</p>
               </div>
             </Reveal>
           </div>

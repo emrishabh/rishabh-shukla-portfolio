@@ -55,7 +55,7 @@ export function Nav() {
           <span className="hidden text-sm font-medium tracking-tight sm:block">Rishabh Shukla</span>
         </a>
 
-        <ul className="hidden items-center gap-1 rounded-full border border-line bg-white/[0.02] p-1 lg:flex">
+        <ul className="hidden items-center gap-1 rounded-full border border-line bg-white/[0.02] p-1 xl:flex">
           {navItems.map((n) => (
             <li key={n.id}>
               <a
@@ -110,7 +110,7 @@ export function Nav() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
-            className="grid size-10 place-items-center rounded-full border border-line-strong lg:hidden"
+            className="grid size-10 place-items-center rounded-full border border-line-strong xl:hidden"
           >
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
@@ -125,7 +125,7 @@ export function Nav() {
             animate={{ opacity: 1, height: "100dvh" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden bg-ink lg:hidden"
+            className="overflow-hidden bg-ink xl:hidden"
           >
             <ul className="flex flex-col gap-1 px-5 pt-6">
               {navItems.map((n, i) => (

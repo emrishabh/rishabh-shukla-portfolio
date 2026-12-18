@@ -14,6 +14,8 @@ export type Experience = {
   description: string;
   highlights: string[];
   contribution?: string;
+  /** Work in progress today; shows a "Currently working" badge. */
+  current?: boolean;
   link?: { label: string; href: string };
 };
 
@@ -107,9 +109,23 @@ export const engagementsPeriod = "May 2026 — Nov 2026";
 
 export const engagements: Experience[] = [
   {
+    id: "hasiru",
+    current: true,
+    name: "Hasiru Nidhi",
+    role: "Product & Technology Development",
+    kind: "Project engagement",
+    description: "Nature stays and experiences company near Bengaluru.",
+    highlights: [
+      "Website structure, contact and booking forms.",
+      "Product and technology development of the stays marketplace: traveller, host and admin portals, with ongoing improvements.",
+    ],
+    contribution: "Took the marketplace live at hasirunidhi.com, connected to its production database.",
+    link: { label: "www.hasirunidhi.com", href: "https://www.hasirunidhi.com" },
+  },
+  {
     id: "bloocube",
     name: "BlooCube",
-    role: "CTO / Technology Lead",
+    role: "Product Developer",
     kind: "Project engagement",
     description: "Brand and creator collaboration marketplace.",
     highlights: [
@@ -146,19 +162,6 @@ export const engagements: Experience[] = [
     ],
     contribution: "Packaged growth and technology services into a priced, full-funnel offer.",
     link: { label: "instabeam.site", href: "https://instabeam.site" },
-  },
-  {
-    id: "hasiru",
-    name: "Hasiru Nidhi",
-    role: "Website & Digital Product Consultant",
-    kind: "Project engagement",
-    description: "Nature stays and experiences company near Bengaluru.",
-    highlights: [
-      "Website structure, contact and booking forms.",
-      "Frontend implementation, Vercel deployment with GitHub version control, ongoing improvements.",
-    ],
-    contribution: "Delivered the live website; Supabase database integration is planned.",
-    link: { label: "hasiru-nidhi.vercel.app", href: "https://hasiru-nidhi.vercel.app" },
   },
   {
     id: "kumba",
@@ -200,6 +203,8 @@ export type Project = {
   stack: string[];
   image: string;
   imageAlt: string;
+  /** When the screenshot was taken, if not November 2026. */
+  captured?: string;
   links: { label: string; href: string }[];
   note?: string;
   /** Verified headline results shown on the card. */
@@ -209,6 +214,39 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "hasiru-nidhi",
+    name: "Hasiru Nidhi",
+    kicker: "Nature stays & experiences · Bengaluru",
+    tagline: "A nature-stay brand website, extended into a stays marketplace with host and admin portals.",
+    status: { label: "Live · currently working", tone: "live" },
+    role: "Product & Technology Development",
+    problem:
+      "A nature-stay company an hour from Bengaluru needed one place to market stays and experiences, and to take bookings, quotes and host applications.",
+    work: [
+      "Website structure and information architecture",
+      "Contact, booking-request and gardening quote forms",
+      "Stay search, property pages and an 8-step host listing wizard",
+      "Traveller, host and admin dashboards with booking-request handling and double-booking protection",
+      "Supabase schema with row-level security; Vitest database tests and Playwright smoke tests in CI",
+      "Production launch on the company domain, with GitHub version control and CI",
+    ],
+    built: [
+      "Live site at www.hasirunidhi.com, connected to its production Supabase database",
+      "Traveller, host and admin portals, with automated unit, database and browser tests",
+    ],
+    planned: [
+      "Online payments and payouts (not switched on yet)",
+    ],
+    stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "Supabase", "Zod", "GSAP", "Vitest", "Playwright", "GitHub Actions", "Hostinger"],
+    image: "/projects/hasiru-nidhi.jpg",
+    imageAlt: "Hasiru Nidhi homepage: a world closer to nature",
+    captured: "December 2026",
+    links: [
+      { label: "www.hasirunidhi.com", href: "https://www.hasirunidhi.com" },
+      { label: "GitHub", href: "https://github.com/emrishabh/hasiru-nidhi-website-2" },
+    ],
+  },
   {
     slug: "mechservi",
     name: "MechServi",
@@ -229,22 +267,22 @@ export const projects: Project[] = [
       "Brand, website content, social media and creative assets, built in-house",
     ],
     built: [
-      "Live customer business at mechservi.in with partner network and booking workflow",
+      "Live customer business at www.mechservi.in with partner network and booking workflow",
       "Next-generation platform in private development: NestJS + Prisma/PostgreSQL API, Next.js admin, and Flutter customer and partner apps",
     ],
     stack: ["Meta Ads", "Google Ads", "WhatsApp Business API", "CRM", "NestJS", "PostgreSQL", "Next.js", "Flutter"],
     image: "/projects/mechservi.jpg",
     imageAlt: "MechServi homepage: trusted vehicle services, delivered on your schedule",
-    links: [{ label: "mechservi.in", href: "https://mechservi.in" }],
+    links: [{ label: "www.mechservi.in", href: "https://www.mechservi.in" }],
     note: "Platform source code is private and not publicly launched.",
   },
   {
     slug: "bloocube",
     name: "BlooCube",
-    kicker: "Creator marketplace · Technology lead",
+    kicker: "Creator marketplace · Product development",
     tagline: "A marketplace where brands post campaigns and creators bid, with escrow, wallets and withdrawals.",
     status: { label: "Live at bloocube.com", tone: "live" },
-    role: "CTO / Technology Lead (project engagement)",
+    role: "Product Developer (project engagement)",
     problem:
       "Brands and creators negotiate collaborations in DMs and spreadsheets, with no bidding, no escrow and no payout trail.",
     work: [
@@ -335,48 +373,37 @@ export const projects: Project[] = [
       { label: "GitHub", href: "https://github.com/emrishabh/instabeam5" },
     ],
   },
-  {
-    slug: "hasiru-nidhi",
-    name: "Hasiru Nidhi",
-    kicker: "Nature stays & experiences · Bengaluru",
-    tagline: "A nature-stay brand website, extended into a stays marketplace with host and admin portals.",
-    status: { label: "Live · database pending", tone: "progress" },
-    role: "Website & Digital Product Consultant",
-    problem:
-      "A nature-stay company an hour from Bengaluru needed one place to market stays and experiences, and to take bookings, quotes and host applications.",
-    work: [
-      "Website structure and information architecture",
-      "Contact, booking-request and gardening quote forms",
-      "Stay search, property pages and an 8-step host listing wizard",
-      "Traveller, host and admin dashboards with booking-request handling and double-booking protection",
-      "Supabase schema with row-level security; Vitest database tests and Playwright smoke tests in CI",
-      "Vercel deployment with GitHub version control",
-    ],
-    built: [
-      "Live marketing site and a clearly labelled demo mode for stays",
-      "Marketplace code written and tested (184 Vitest tests, including a real-Postgres suite)",
-    ],
-    planned: [
-      "Connecting the production Supabase database, which enables accounts and live bookings",
-      "Payments and payouts (not built)",
-    ],
-    stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "Supabase", "Zod", "GSAP", "Vitest", "Playwright", "GitHub Actions", "Vercel"],
-    image: "/projects/hasiru-nidhi.jpg",
-    imageAlt: "Hasiru Nidhi homepage: escape the city, embrace nature",
-    links: [
-      { label: "hasiru-nidhi.vercel.app", href: "https://hasiru-nidhi.vercel.app" },
-      { label: "GitHub", href: "https://github.com/emrishabh/hasiru-nidhi-website-2" },
-    ],
-  },
 ];
 
+/** Facts taken from the live eBook page (December 2026). No sales figures are claimed. */
+export const ebook = {
+  href: "https://emrishabh.github.io/meta-ads-ebook/",
+  label: "emrishabh.github.io/meta-ads-ebook",
+  facts: [
+    { value: "32", label: "Pages" },
+    { value: "11", label: "Chapters" },
+    { value: "5", label: "Bonuses" },
+    { value: "₹199", label: "One-time price" },
+  ],
+  covers: [
+    "Business Manager, ad account, Pixel and Conversions API setup",
+    "Cold, warm and hot audiences, lookalikes and retargeting",
+    "Ad creatives: 10 copy templates, 50 headlines and 20 hooks",
+    "Budgeting, bid strategy and reading Ads Manager numbers",
+    "Scaling campaigns and avoiding ad fatigue",
+    "Shopify setup, from ad click to checkout",
+  ],
+  analysis: [
+    { title: "Audience", body: "First-time advertisers in India: small business owners, Shopify sellers, freelancers and coaches who boost posts without tracking the results." },
+    { title: "Positioning", body: "A practical guide from someone who runs campaigns, in plain English. It starts from account setup, so no earlier ads experience is needed." },
+    { title: "Offer", body: "A low one-time price keeps the decision small. Checklists, copy structures and AI prompts help readers act on the book, not only read it." },
+    { title: "Sales funnel", body: "One page with one action: read the offer, check the sample pages, pay on Razorpay, then download the PDF." },
+    { title: "Building trust", body: "Three real pages can be read before paying. The page says who should not buy, promises no fixed return and states the refund terms." },
+    { title: "What I would test next", body: "A free sample chapter by email or WhatsApp, to follow up with visitors who are not ready to buy, and a shorter page for mobile traffic." },
+  ],
+};
+
 export const moreRepos = [
-  {
-    name: "meta-ads-ebook",
-    description: "Landing page and lead magnets for a Meta Ads eBook: checklists, ad-copy guides and prompt packs.",
-    stack: "HTML · CSS",
-    href: "https://github.com/emrishabh/meta-ads-ebook",
-  },
   {
     name: "yoga",
     description: "Single-page marketing site for a yoga and wellness niche.",

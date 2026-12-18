@@ -141,6 +141,16 @@ export default function MechServiCaseStudy() {
               <p className="mt-6 max-w-3xl text-xl leading-relaxed text-fg/90 md:text-2xl">
                 Connecting vehicle owners, garages and service partners through one trusted auto-care ecosystem.
               </p>
+              <a
+                href={site.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center gap-2 rounded-full border border-cyan/40 px-5 py-2.5 text-sm font-medium text-cyan transition hover:border-fg hover:text-fg"
+              >
+                <Globe className="size-4" aria-hidden />
+                www.mechservi.in
+                <span className="sr-only">(opens in a new tab)</span>
+              </a>
             </Reveal>
             <Reveal className="mt-8 grid max-w-5xl gap-5 text-lg leading-relaxed text-muted md:grid-cols-2">
               <p>
@@ -208,7 +218,9 @@ export default function MechServiCaseStudy() {
                 <span className="size-2.5 rounded-full bg-white/10" />
                 <span className="size-2.5 rounded-full bg-white/10" />
                 <span className="size-2.5 rounded-full bg-white/10" />
-                <span className="ml-3 font-mono text-[11px] text-dim">mechservi.in</span>
+                <a href={site.website} target="_blank" rel="noopener noreferrer" className="ml-3 font-mono text-xs text-cyan transition hover:text-fg">
+                  www.mechservi.in<span className="sr-only"> (opens in a new tab)</span>
+                </a>
               </div>
               <Image src={asset("/mechservi/website-hero.jpg")} alt="MechServi website: trusted vehicle services, delivered on your terms" width={1184} height={740} className="h-auto w-full" />
             </Reveal>
